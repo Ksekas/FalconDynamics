@@ -71,7 +71,7 @@ export default function FalconDynamicsSite() {
     {
       title: "CAD & Testing",
       icon: Wrench,
-      text: "Using digital modelling, we refined the body shape and prepared the car for manufacturing and evaluation.",
+      text: "Using digital modelling we refined the body shape and prepared the car for manufacturing and evaluation.",
     },
     {
       title: "Final Build",
